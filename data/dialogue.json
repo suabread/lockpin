@@ -1,0 +1,32 @@
+{
+  "restore": {
+    "SIGHT": "The pale haze thins out. Edges sharpen—the brass needle trembles back into focus.",
+    "HEARING": "The pressure pops behind your ears. Every creak of the chain returns, uncomfortably clear.",
+    "CONTROL": "The stiffness leaves your fingers. The weight rests lightly against your palm again.",
+    "MEMORY": "The dark ink recedes along the ledger. Every number you owed returns in neat rows."
+  },
+  "gentleman": {
+    "SIGHT": "Ah... a harsh glare, wasn't it? No matter. I scarcely needed both eyes to read your hands anyway.",
+    "HEARING": "Did the clock stop? Strange—it's dreadfully quiet in here. Just play faster.",
+    "CONTROL": "Slippery finish on these. Keep your eyes on the pan, not my fingers.",
+    "MEMORY": "Counting scraps is dull work. Let's rely on instinct—it suits me better.",
+    "SELF": "Keep the face, keep the table... just leave the door open when I leave.",
+    "victory": "Oh—that's it? Well... rules are rules. Don't look at me like that."
+  },
+  "lady": {
+    "SIGHT": "One perspective dimmed. The numbers remain exactly where they were.",
+    "HEARING": "Noise was always the least honest clue. Proceed.",
+    "CONTROL": "Imprecise. You've earned yourself a slightly louder opponent.",
+    "MEMORY": "Very well. If you prefer a narrower memory, let's see who miscounts first.",
+    "SELF": "A clean calculation. I yield the ledger.",
+    "victory": "The margin was narrow. The balance is settled."
+  },
+  "old": {
+    "SIGHT": "Hm. A curious omission. Do you find the dark makes your guesses braver?",
+    "HEARING": "Silence keeps better company than creaking iron. Carry on.",
+    "CONTROL": "Heavy hands tell poor lies... or perhaps better ones.",
+    "MEMORY": "Records fade eventually. The scale remembers what matters.",
+    "SELF": "Balance achieved. Until you sit down again.",
+    "victory": "You knew the pin wouldn't hold forever. Sit straighter next time."
+  }
+}

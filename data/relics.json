@@ -1,0 +1,52 @@
+{
+  "REL_01": {
+    "name": "Silent Hand",
+    "rarity": "Common",
+    "description": "Silence one drop each round."
+  },
+  "REL_02": {
+    "name": "Hollow Core",
+    "rarity": "Common",
+    "description": "Your first 0g each round counts as −2g."
+  },
+  "REL_03": {
+    "name": "Brass Whisper",
+    "rarity": "Common",
+    "description": "Read the true load band once per round."
+  },
+  "REL_04": {
+    "name": "Dust Veil",
+    "rarity": "Uncommon",
+    "description": "Hide dust and tremor for one placement per round."
+  },
+  "REL_05": {
+    "name": "Balanced Tithe",
+    "rarity": "Uncommon",
+    "description": "Win at exact balance to draft an extra relic."
+  },
+  "REL_06": {
+    "name": "False Echo",
+    "rarity": "Uncommon",
+    "description": "Once per round, make a 0g or 2g sound like 6g."
+  },
+  "REL_07": {
+    "name": "Double-Edged Pin",
+    "rarity": "Rare",
+    "description": "Raise the limit by 2g. A false call costs a relic slot."
+  },
+  "REL_08": {
+    "name": "Underdog’s Lever",
+    "rarity": "Rare",
+    "description": "Each lost sense adds 15% confusion to your rival’s read."
+  },
+  "REL_09": {
+    "name": "Borrowed Ledger",
+    "rarity": "Common",
+    "description": "See one sealed weight at the start of each round."
+  },
+  "REL_10": {
+    "name": "Counterweight Pact",
+    "rarity": "Rare",
+    "description": "Once per match, swap a random weight for a sealed one."
+  }
+}

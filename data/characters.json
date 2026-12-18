@@ -1,0 +1,20 @@
+{
+  "gentleman": {
+    "name": "The Handsome Gentleman",
+    "tier": "low",
+    "gimmick": "Vanity",
+    "description": "Plays heavy to protect his pride."
+  },
+  "lady": {
+    "name": "The Lady",
+    "tier": "standard",
+    "gimmick": "Precision",
+    "description": "Studies your play and targets the sense you rely on."
+  },
+  "old": {
+    "name": "The Unknown Old Gentleman",
+    "tier": "high",
+    "gimmick": "Bargain",
+    "description": "Makes you choose what to surrender. Offers a price for your sight."
+  }
+}
