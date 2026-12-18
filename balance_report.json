@@ -1,0 +1,234 @@
+{
+  "firstSeed": 849201,
+  "requested": 10000,
+  "mode": {
+    "opponentId": "lady",
+    "aiTier": "standard",
+    "gimmickEnabled": true,
+    "thresholdMultiplier": 1,
+    "fiveStakeMode": false
+  },
+  "aggregate": {
+    "matches": 10000,
+    "playerWins": 1350,
+    "rounds": 49871,
+    "exact": 10754,
+    "autoRelease": 2168,
+    "suddenDeaths": 688,
+    "openerWins": 23791,
+    "secondMoverWins": 25392,
+    "playerReachedOne": 9041,
+    "aiReachedOne": 1886,
+    "playerComebacks": 391,
+    "aiComebacks": 536,
+    "seconds": 3232234.6,
+    "actions": 224451,
+    "playerWinRate": 0.135,
+    "averageRounds": 4.9871,
+    "estimatedMinutes": 5.387057666666671,
+    "exactRate": 0.21563634176174531,
+    "openerWinRate": 0.48372405099322935,
+    "comebackRate": 0.08483572801317836,
+    "playerComebackRate": 0.04324742838181617,
+    "aiComebackRate": 0.2841993637327678
+  },
+  "byStrategy": {
+    "random": {
+      "matches": 2000,
+      "playerWins": 4,
+      "rounds": 8667,
+      "exact": 1081,
+      "autoRelease": 42,
+      "suddenDeaths": 3,
+      "openerWins": 4018,
+      "secondMoverWins": 4646,
+      "playerReachedOne": 1998,
+      "aiReachedOne": 17,
+      "playerComebacks": 2,
+      "aiComebacks": 13,
+      "seconds": 478067,
+      "actions": 31245,
+      "playerWinRate": 0.002,
+      "averageRounds": 4.3335,
+      "estimatedMinutes": 3.983891666666671,
+      "exactRate": 0.124725972077997,
+      "openerWinRate": 0.46375807940904895,
+      "comebackRate": 0.007444168734491315,
+      "playerComebackRate": 0.001001001001001001,
+      "aiComebackRate": 0.7647058823529411
+    },
+    "greedy": {
+      "matches": 2000,
+      "playerWins": 219,
+      "rounds": 10499,
+      "exact": 3641,
+      "autoRelease": 127,
+      "suddenDeaths": 54,
+      "openerWins": 5130,
+      "secondMoverWins": 5315,
+      "playerReachedOne": 1863,
+      "aiReachedOne": 366,
+      "playerComebacks": 82,
+      "aiComebacks": 147,
+      "seconds": 702435.4,
+      "actions": 48711,
+      "playerWinRate": 0.1095,
+      "averageRounds": 5.2495,
+      "estimatedMinutes": 5.853628333333334,
+      "exactRate": 0.3467949328507477,
+      "openerWinRate": 0.49114408808042126,
+      "comebackRate": 0.10273665320771647,
+      "playerComebackRate": 0.0440150295222759,
+      "aiComebackRate": 0.4016393442622951
+    },
+    "zeroSpam": {
+      "matches": 2000,
+      "playerWins": 305,
+      "rounds": 10511,
+      "exact": 3342,
+      "autoRelease": 963,
+      "suddenDeaths": 223,
+      "openerWins": 4874,
+      "secondMoverWins": 5414,
+      "playerReachedOne": 1788,
+      "aiReachedOne": 431,
+      "playerComebacks": 93,
+      "aiComebacks": 126,
+      "seconds": 800515.2,
+      "actions": 63533,
+      "playerWinRate": 0.1525,
+      "averageRounds": 5.2555,
+      "estimatedMinutes": 6.670960000000005,
+      "exactRate": 0.31795262106364763,
+      "openerWinRate": 0.473755832037325,
+      "comebackRate": 0.09869310500225327,
+      "playerComebackRate": 0.05201342281879195,
+      "aiComebackRate": 0.2923433874709977
+    },
+    "alwaysCall": {
+      "matches": 2000,
+      "playerWins": 0,
+      "rounds": 8000,
+      "exact": 0,
+      "autoRelease": 0,
+      "suddenDeaths": 0,
+      "openerWins": 4000,
+      "secondMoverWins": 4000,
+      "playerReachedOne": 2000,
+      "aiReachedOne": 0,
+      "playerComebacks": 0,
+      "aiComebacks": 0,
+      "seconds": 314807.2,
+      "actions": 12006,
+      "playerWinRate": 0,
+      "averageRounds": 4,
+      "estimatedMinutes": 2.6233933333333415,
+      "exactRate": 0,
+      "openerWinRate": 0.5,
+      "comebackRate": 0,
+      "playerComebackRate": 0,
+      "aiComebackRate": null
+    },
+    "bayesian": {
+      "matches": 2000,
+      "playerWins": 822,
+      "rounds": 12194,
+      "exact": 2690,
+      "autoRelease": 1036,
+      "suddenDeaths": 408,
+      "openerWins": 5769,
+      "secondMoverWins": 6017,
+      "playerReachedOne": 1392,
+      "aiReachedOne": 1072,
+      "playerComebacks": 214,
+      "aiComebacks": 250,
+      "seconds": 936409.8,
+      "actions": 68956,
+      "playerWinRate": 0.411,
+      "averageRounds": 6.097,
+      "estimatedMinutes": 7.803415000000003,
+      "exactRate": 0.2206002952271609,
+      "openerWinRate": 0.48947904293229255,
+      "comebackRate": 0.18831168831168832,
+      "playerComebackRate": 0.15373563218390804,
+      "aiComebackRate": 0.2332089552238806
+    }
+  },
+  "kpis": {
+    "zeroSpamWinRate": {
+      "value": 0.1525,
+      "target": "< 0.35",
+      "status": "PASS"
+    },
+    "alwaysCallWinRate": {
+      "value": 0,
+      "target": "< 0.20",
+      "status": "PASS"
+    },
+    "averageRounds": {
+      "value": 4.9871,
+      "target": "4–9",
+      "status": "PASS"
+    },
+    "estimatedMinutes": {
+      "value": 5.387057666666671,
+      "target": "8–18",
+      "status": "MISS"
+    },
+    "comebackRate": {
+      "value": 0.08483572801317836,
+      "target": "0.12–0.25",
+      "status": "MISS"
+    },
+    "exactRate": {
+      "value": 0.21563634176174531,
+      "target": "0.10–0.20",
+      "status": "MISS"
+    },
+    "hiddenStateFailures": {
+      "value": 0,
+      "target": "0",
+      "status": "PASS"
+    },
+    "softlocksOrErrors": {
+      "value": 0,
+      "target": "0 in 10,000",
+      "status": "PASS"
+    }
+  },
+  "anomalies": [
+    "estimatedMinutes",
+    "comebackRate",
+    "exactRate"
+  ],
+  "pairedHiddenStateChecks": {
+    "attempts": 10000,
+    "failures": 0
+  },
+  "failures": [],
+  "methodology": {
+    "opponents": "Rotating strategies vs Standard Lady. Same reward and draft logic on both sides.",
+    "policies": {
+      "random": "Call with probability 0.33, else play a random weight.",
+      "greedy": "Treat unknown adds as 3g. Play the heaviest fitting weight or call.",
+      "zeroSpam": "Always lead with zeros, then play lightest until high tremor, groan or overload whisper.",
+      "alwaysCall": "Call on first opportunity (turn one or two).",
+      "bayesian": "Standard posterior agent vs Standard posterior agent."
+    },
+    "rates": "Fractions, not percentages. Aggregate is over all completed matches including degenerate policies.",
+    "comeback": "Each side entering a round at one stake counted once per match. Wins by those sides divided by qualifying side-matches.",
+    "exact": "All exact releases divided by all completed rounds, including automatic releases.",
+    "opener": "Round wins by the first mover divided by decisive rounds. The player starts odd rounds.",
+    "hiddenState": "One paired observation, posterior and action check per match. Vary rival hand and sealed tray, hold earned clues and decision RNG fixed. Vitest suite runs separately.",
+    "time": "Estimated real minutes from decision counts and fixed timing assumptions. No player telemetry.",
+    "seconds": {
+      "playerDecision": 16,
+      "playerWithoutControl": 10,
+      "aiDecision": 1.2,
+      "vacuumAndReveal": 4,
+      "playerReward": 10,
+      "playerDraft": 25,
+      "nextDeal": 2
+    }
+  }
+}
