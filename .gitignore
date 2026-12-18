@@ -1,0 +1,6 @@
+.tmp/
+.npm-cache/
+node_modules/
+dist/
+coverage/
+*.local
