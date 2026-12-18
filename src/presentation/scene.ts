@@ -127,8 +127,20 @@ export function createScene(canvas: HTMLCanvasElement) {
     const reach = !blind && play?.actor === 'ai' && drop < 0.8 ? Math.sin((drop * Math.PI) / 0.8) : 0
     const gesture = react < 2 ? Math.sin((react * Math.PI) / 2) : 0
     const persona = view?.mode.opponentId
-    if (persona === 'lady' && loss === 'SIGHT') bust.nodes.LeftEye.visible = react < 1 || react > 1.4
-    else bust.nodes.LeftEye.visible = true
+    if (persona && bust === busts.get(persona)) {
+      if (!reduced) {
+        // A glance at the pin, then back to the player. No private game state drives the pose.
+        Head.rotation.x += push * 0.099 + 0.058 * reach
+        Head.rotation.z += 0.009 * Math.sin(0.94 * t) + (persona === 'gentleman' ? 0.038 * reach : 0)
+        bust.nodes.Torso.position.y = 0.012 * Math.sin(t * 1.36)
+      }
+      const cycle = t % (persona === 'lady' ? 6.7 : persona === 'old' ? 5.8 : 4.45)
+      const blink = reduced ? 1 : T.MathUtils.smoothstep(Math.abs(cycle - 1.8), 0, 0.115)
+      const close =
+        persona === 'lady' && loss === 'SIGHT' ? T.MathUtils.smoothstep(Math.abs(react - 1.2), 0.1, 0.24) : 1
+      bust.nodes.LeftEye.scale.y = Math.max(0.05, Math.min(blink, close))
+      bust.nodes.RightEye.scale.y = Math.max(0.05, blink)
+    }
     if (persona === 'old') Head.rotation.x -= gesture * 0.15
     if (persona === 'gentleman') Head.rotation.y += gesture * 0.31
     LeftHand.position.copy(handNeutral)
