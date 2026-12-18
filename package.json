@@ -1,1 +1,27 @@
-{"name":"the-lock-pin-scale","version":"0.1.0","private":true,"type":"module","scripts":{"dev":"vite","test":"vitest run","sim":"tsx src/sim/runner.ts","build":"tsc --noEmit && vite build","preview":"vite preview"},"dependencies":{"three":"^0.180.0"},"devDependencies":{"@types/node":"^24.19.5","@types/three":"^0.180.0","tsx":"^4.23.16","typescript":"5.9","vite":"^7.3.8","vitest":"^4.1.12"}}
+{
+  "name": "the-lock-pin-scale",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "test": "vitest run",
+    "sim": "tsx src/sim/runner.ts",
+    "build": "tsc -p tsconfig.headless.json && tsc --noEmit && vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@fontsource/cinzel": "^5.3.1",
+    "@fontsource/eb-garamond": "^5.3.1",
+    "@fontsource/ibm-plex-sans": "^5.3.1",
+    "three": "^0.180.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.19.5",
+    "@types/three": "^0.180.0",
+    "tsx": "^4.23.16",
+    "typescript": "5.9",
+    "vite": "^7.3.8",
+    "vitest": "^4.1.12"
+  }
+}
